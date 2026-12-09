@@ -16,13 +16,13 @@ Learning Rust. Usually writing Python.
 
 ### Stack
 
-<samp>Python · TypeScript · Rust (learning) · HTML · CSS</samp>
+<samp>Python, TypeScript, Rust (learning), HTML, CSS</samp>
 
-<samp>Linux · Docker · Git · Cloudflare · FastAPI · n8n</samp>
+<samp>Linux, Docker, Git, Cloudflare, FastAPI, n8n</samp>
 
 ### Projects
 
-**[Pico](https://github.com/mztaq/pico)** · [try it](https://picompiler.pages.dev)  
+**[Pico](https://picompiler.pages.dev)**  
 Pseudocode compiler, flowcharts, logic gates, and CPU simulations in the browser. Built with my team.
 
 **[MetaStrip](https://github.com/mztaq/meta-strip)**  
